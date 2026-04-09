@@ -1,0 +1,42 @@
+[
+  {
+    "source_domain": "door hinge",
+    "target_domain": "elbow isolation in robotic dance",
+    "mapping_description": "A door hinge constrains the door's motion to rotation in exactly one plane. Similarly, when isolating the elbow in robotic dance, the joint should move only in the flexion-extension plane. Just as a hinge cannot allow the door to slide sideways or twist, the elbow during isolation must not allow lateral drift, rotation, or wrist deviation. The 'pin' of the hinge maps to the dancer's conscious effort to lock all degrees of freedom except the one being used. When you lock a door open by engaging the hinge's stop mechanism, that maps to the isometric hold at the end of an elbow isolation \u2014 the joint reaches its target angle and is held rigidly in place."
+  },
+  {
+    "source_domain": "pause button on a video player",
+    "target_domain": "Dimestop freeze execution",
+    "mapping_description": "When you press pause on a video player, all motion stops instantaneously and completely \u2014 there is no gradual slowdown, no residual drift, no partial movement. Every pixel freezes at once. Dimestop works the same way: the dancer's entire body must freeze simultaneously and absolutely at the moment of the stop. The 'play' state maps to the dancer's fluid movement phase, the 'pause press' maps to the neural command to fire all locking muscles, and the 'frozen frame' maps to the held position. Just as a paused video shows no motion at all \u2014 not even a subtle vibration \u2014 the Dimestop hold should show zero visible movement including breathing-induced chest motion."
+  },
+  {
+    "source_domain": "piston in an engine",
+    "target_domain": "chest pop / hit technique",
+    "mapping_description": "An engine piston fires with a sudden, explosive burst of force in one direction, then immediately retracts to its resting position. The chest pop works identically: the pectoral muscles fire a rapid, explosive contraction (the power stroke) that visibly jolts the chest forward, then immediately relax to return the chest to neutral (the retraction). Like a piston, the pop has exactly two states \u2014 fired and retracted \u2014 with no intermediate lingering. The speed of the transition is what creates the mechanical illusion. A slow piston would not drive an engine; a slow chest contraction would not create a pop."
+  },
+  {
+    "source_domain": "stop-motion animation filmmaking",
+    "target_domain": "waving with robotic quality",
+    "mapping_description": "In stop-motion animation, a filmmaker moves the puppet one small increment, takes a photograph, moves it again, takes another photograph. Each frame is a discrete, held position \u2014 there is no continuous motion, only a sequence of frozen poses. Robotic waving follows the same principle: instead of a smooth, fluid wave, each body segment snaps to its target position and holds briefly (the 'photograph') before the next segment begins its movement. The inter-segment delay maps to the time between frames. The overall illusion of continuous motion emerges from the sequence of discrete positions, just as stop-motion animation creates the illusion of movement from a sequence of still photographs."
+  },
+  {
+    "source_domain": "clockwork gear train",
+    "target_domain": "sequential body isolation chain",
+    "mapping_description": "In a clockwork mechanism, each gear engages the next in sequence \u2014 the first gear turns, its teeth catch the second gear, which then catches the third. Energy transfers mechanically from gear to gear with precise, rigid coupling. In sequential body isolation, each body segment 'engages' the next in the chain: the shoulder moves, then its completion triggers the chest, which triggers the hips. The rigid teeth of the gears map to the discrete, mechanical transitions between segments. Just as a clock gear cannot skip a tooth or reverse mid-rotation, each body segment must complete its full motion before handing off to the next."
+  },
+  {
+    "source_domain": "hydraulic brake system in a car",
+    "target_domain": "controlled deceleration in Dimestop",
+    "mapping_description": "A hydraulic brake converts the driver's foot pressure into distributed clamping force across all brake pads simultaneously, bringing the car from full speed to a stop. The harder the press, the faster the stop. In Dimestop, the dancer's neural command functions like the brake pedal \u2014 it must distribute the 'stop' signal to all joints simultaneously. Just as hydraulic fluid transmits force equally to all wheels at once, the motor command must reach all muscle groups at the same instant. A car that brakes with the front wheels before the rear wheels skids; a dancer who stops the arms before the legs breaks the mechanical illusion."
+  },
+  {
+    "source_domain": "electrical circuit breaker",
+    "target_domain": "isolation of movement to a single segment",
+    "mapping_description": "A circuit breaker instantly disconnects one section of an electrical system from the rest, preventing current from flowing beyond that section. In body isolation, the dancer 'breaks the circuit' between the moving segment and all adjacent segments. When isolating the chest, the neural connections to the hips and shoulders are functionally 'tripped' \u2014 no movement energy passes through. The moving segment has full 'power' (range of motion and speed), while all other segments are 'off the grid' (stationary). Resetting the breaker maps to ending the isolation and allowing normal kinetic chain movement to resume."
+  },
+  {
+    "source_domain": "metronome with a physical arm",
+    "target_domain": "beat synchronization and internal timing",
+    "mapping_description": "A metronome's arm swings with mechanical precision \u2014 each tick lands at exactly equal intervals, governed by the physics of the pendulum. The dancer's internal beat tracker must function like this metronome: establishing a steady internal pulse that ticks regardless of what the body is doing. Just as the metronome arm reaches its extreme position (the tick) at the exact same interval every time, the dancer's movement endpoints (stops, pops, position arrivals) must land on the beat with clock-like regularity. The weight on the metronome arm maps to tempo \u2014 moving the weight changes the speed but not the precision."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dimestop",
+    "category": "foundation_movement",
+    "difficulty": "beginner",
+    "description": "Dimestop is a foundational robotic dance technique characterized by an instantaneous, sharp freeze of all body motion. The dancer moves fluidly and then abruptly halts every muscle group simultaneously, creating the illusion of a video pausing. The stop must appear mechanically precise \u2014 no residual sway, wobble, or drift. Effective Dimestop requires full-body tension at the moment of the freeze, controlled breathing to avoid visible chest movement, and the ability to resume motion with equal sharpness. It is typically executed on strong musical accents (downbeats or snare hits) to reinforce the mechanical illusion."
+  },
+  {
+    "name": "Body Isolation",
+    "category": "foundation_movement",
+    "difficulty": "beginner",
+    "description": "Body Isolation is the ability to move one body segment independently while all other segments remain completely stationary. In robotic dance, isolation creates the illusion that each body part operates as a separate mechanical unit. Key isolation zones include the head (lateral tilts, forward-back nods, horizontal slides), shoulders (vertical lifts, forward-back rolls independent of chest), chest (lateral shifts, forward-back pumps without hip movement), hips (lateral shifts, circular rolls without upper-body response), and individual arm or hand segments. Mastery requires developing independent neuromuscular control over each segment and suppressing the body\u2019s natural kinetic chain responses."
+  },
+  {
+    "name": "Pop / Hit",
+    "category": "foundation_movement",
+    "difficulty": "beginner",
+    "description": "A pop or hit is a rapid, voluntary muscle contraction and immediate release that produces a visible jolt or 'hit' in the body. In robotic dance, pops accentuate transitions between positions, creating staccato punctuation in the movement flow. Common pop locations include the chest (pectoral flex), arms (bicep and forearm flex), neck (sternocleidomastoid contraction), and legs (quadricep flex). The contraction should last no more than a fraction of a second. Clean pops require isolation \u2014 the contraction should not visibly spread to adjacent muscle groups."
+  },
+  {
+    "name": "Waving",
+    "category": "foundation_movement",
+    "difficulty": "intermediate",
+    "description": "Waving creates the illusion of a continuous wave of energy passing sequentially through connected body segments. In arm waving, the motion flows from fingertips through the wrist, forearm, elbow, upper arm, shoulder, and optionally across the chest to the opposite arm. Each segment moves in sequence with a slight delay, while segments that the wave has 'passed through' return to neutral. Robotic waving adds a mechanical quality by making each segment transition discrete rather than fluid \u2014 each segment snaps into position and holds briefly before the next segment begins, creating a stop-motion cascading effect."
+  },
+  {
+    "name": "Beat Synchronization",
+    "category": "rhythm",
+    "difficulty": "beginner",
+    "description": "Beat synchronization is the ability to align movement execution precisely with musical beats. In robotic dance, movements typically land on strong beats (counts 1 and 3 in 4/4 time) or on the snare (counts 2 and 4). Beginners start by executing one movement per beat at slow tempos (80-100 BPM), then progress to half-beat and quarter-beat subdivisions. Key to synchronization is anticipatory motor planning \u2014 the dancer must initiate movement slightly before the beat so that the visible stop or pop coincides exactly with the musical accent."
+  },
+  {
+    "name": "Rhythmic Subdivision",
+    "category": "rhythm",
+    "difficulty": "intermediate",
+    "description": "Rhythmic subdivision is the ability to perceive and move to subdivisions of the main beat \u2014 eighth notes, sixteenth notes, and triplets. In robotic dance, subdivision allows the dancer to create complex timing patterns: a Dimestop on every eighth note produces rapid-fire freezes, while alternating between quarter-note stops and sixteenth-note isolations creates rhythmic texture. Mastery involves internal counting at subdivision level while executing movements that span different rhythmic durations, maintaining mechanical precision at each level."
+  },
+  {
+    "name": "Freestyle Recombination",
+    "category": "creativity",
+    "difficulty": "intermediate",
+    "description": "Freestyle recombination is the real-time generation of novel movement sequences by combining, reordering, and modifying learned movement primitives. In robotic dance, this means chaining Dimestops, isolations, pops, and waves in unpracticed orders, varying their spatial orientation, timing, and intensity. Creative recombination requires a mental library of movement primitives, the ability to access them under time pressure, and the judgment to select combinations that maintain stylistic coherence while introducing surprise."
+  },
+  {
+    "name": "Constraint-Based Improvisation",
+    "category": "creativity",
+    "difficulty": "advanced",
+    "description": "Constraint-based improvisation involves generating novel movement while adhering to the stylistic rules of robotic dance. Unlike free-form dance, the robotic style imposes constraints: movements should appear mechanical, transitions should be sharp rather than fluid, and the overall aesthetic must suggest non-organic motion. Skilled improvisers internalize these constraints so deeply that creative variation occurs within the style automatically, allowing them to respond to unexpected musical changes or audience energy while never breaking the robotic illusion."
+  }
+]

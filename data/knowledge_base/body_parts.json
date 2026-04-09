@@ -1,0 +1,16 @@
+[
+  {"name": "head", "segment_group": "upper_body"},
+  {"name": "neck", "segment_group": "upper_body"},
+  {"name": "shoulders", "segment_group": "upper_body"},
+  {"name": "chest", "segment_group": "core"},
+  {"name": "hips", "segment_group": "core"},
+  {"name": "upper arm", "segment_group": "upper_body"},
+  {"name": "elbow", "segment_group": "upper_body"},
+  {"name": "forearm", "segment_group": "upper_body"},
+  {"name": "wrist", "segment_group": "extremities"},
+  {"name": "fingers", "segment_group": "extremities"},
+  {"name": "hands", "segment_group": "extremities"},
+  {"name": "quadriceps", "segment_group": "lower_body"},
+  {"name": "knee", "segment_group": "lower_body"},
+  {"name": "ankle", "segment_group": "lower_body"}
+]

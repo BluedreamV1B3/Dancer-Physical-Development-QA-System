@@ -1,0 +1,55 @@
+{
+  "REQUIRES_TECHNIQUE": [
+    {"from_skill": "Dimestop", "to_technique": "Joint Locking"},
+    {"from_skill": "Dimestop", "to_technique": "Controlled Deceleration"},
+    {"from_skill": "Body Isolation", "to_technique": "Segment Isolation Control"},
+    {"from_skill": "Pop / Hit", "to_technique": "Muscle Contraction Pulse"},
+    {"from_skill": "Waving", "to_technique": "Sequential Segment Activation"},
+    {"from_skill": "Waving", "to_technique": "Segment Isolation Control"},
+    {"from_skill": "Beat Synchronization", "to_technique": "Anticipatory Motor Timing"}
+  ],
+  "BUILDS_ON": [
+    {"from_skill": "Waving", "to_skill": "Body Isolation"},
+    {"from_skill": "Rhythmic Subdivision", "to_skill": "Beat Synchronization"},
+    {"from_skill": "Freestyle Recombination", "to_skill": "Dimestop"},
+    {"from_skill": "Freestyle Recombination", "to_skill": "Body Isolation"},
+    {"from_skill": "Freestyle Recombination", "to_skill": "Beat Synchronization"},
+    {"from_skill": "Constraint-Based Improvisation", "to_skill": "Freestyle Recombination"}
+  ],
+  "GROUNDED_IN": [
+    {"from_skill": "Dimestop", "to_concept": "Embodied Cognition Principle"},
+    {"from_skill": "Body Isolation", "to_concept": "Proprioceptive Feedback"},
+    {"from_skill": "Body Isolation", "to_concept": "Coordination and Kinetic Chain Development"},
+    {"from_skill": "Waving", "to_concept": "Motor Schema Theory"},
+    {"from_skill": "Freestyle Recombination", "to_concept": "Motor Schema Theory"},
+    {"from_skill": "Freestyle Recombination", "to_concept": "Cognitive Load in Motor Learning"},
+    {"from_skill": "Constraint-Based Improvisation", "to_concept": "Stages of Motor Learning (Fitts and Posner)"}
+  ],
+  "HAS_ANALOGY": [
+    {"from_technique": "Joint Locking", "to_analogy_source": "door hinge"},
+    {"from_technique": "Joint Locking", "to_analogy_source": "hydraulic brake system in a car"},
+    {"from_technique": "Controlled Deceleration", "to_analogy_source": "pause button on a video player"},
+    {"from_technique": "Controlled Deceleration", "to_analogy_source": "hydraulic brake system in a car"},
+    {"from_technique": "Segment Isolation Control", "to_analogy_source": "electrical circuit breaker"},
+    {"from_technique": "Muscle Contraction Pulse", "to_analogy_source": "piston in an engine"},
+    {"from_technique": "Sequential Segment Activation", "to_analogy_source": "stop-motion animation filmmaking"},
+    {"from_technique": "Sequential Segment Activation", "to_analogy_source": "clockwork gear train"},
+    {"from_technique": "Anticipatory Motor Timing", "to_analogy_source": "metronome with a physical arm"}
+  ],
+  "INVOLVES_BODY_PART": [
+    {"from_technique": "Joint Locking", "to_body_parts": ["elbow", "wrist", "shoulders", "knee", "ankle"]},
+    {"from_technique": "Segment Isolation Control", "to_body_parts": ["head", "shoulders", "chest", "hips", "upper arm", "hands"]},
+    {"from_technique": "Controlled Deceleration", "to_body_parts": ["upper arm", "forearm", "quadriceps", "head", "chest"]},
+    {"from_technique": "Sequential Segment Activation", "to_body_parts": ["fingers", "wrist", "forearm", "elbow", "upper arm", "shoulders", "chest"]},
+    {"from_technique": "Muscle Contraction Pulse", "to_body_parts": ["chest", "upper arm", "forearm", "neck", "quadriceps"]},
+    {"from_technique": "Anticipatory Motor Timing", "to_body_parts": ["head", "neck", "shoulders", "chest", "hips", "upper arm", "elbow", "forearm", "wrist", "fingers", "hands", "quadriceps", "knee", "ankle"]}
+  ],
+  "RELATED_TO": [
+    {"from_concept": "Embodied Cognition Principle", "to_concept": "Proprioceptive Feedback"},
+    {"from_concept": "Proprioceptive Feedback", "to_concept": "Proprioception and Balance Development"},
+    {"from_concept": "Motor Schema Theory", "to_concept": "Stages of Motor Learning (Fitts and Posner)"},
+    {"from_concept": "Cognitive Load in Motor Learning", "to_concept": "Stages of Motor Learning (Fitts and Posner)"},
+    {"from_concept": "Repetitive Strain and Joint Stress in Dance", "to_concept": "Coordination and Kinetic Chain Development"},
+    {"from_concept": "Proprioception and Balance Development", "to_concept": "Coordination and Kinetic Chain Development"}
+  ]
+}

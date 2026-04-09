@@ -1,0 +1,14 @@
+.env
+.jupyter_runtime/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/graph_store.json
+results/
+evaluation/analysis.executed.ipynb
+
+.ipynb_checkpoints/
+.DS_Store

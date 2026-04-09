@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Joint Locking",
+    "description": "Joint locking is the simultaneous contraction of agonist and antagonist muscles around a joint to halt all motion at that joint instantaneously. For example, locking the elbow requires co-contracting the biceps and triceps so the forearm cannot move in any direction. The lock must be absolute \u2014 no micro-oscillations or residual momentum. Common locking points in robotic dance include the elbow, wrist, shoulder, knee, and ankle. Practice begins with single-joint locks in isolation, then progresses to multi-joint simultaneous locks for full-body Dimestop execution.",
+    "body_parts": ["elbow", "wrist", "shoulders", "knee", "ankle"],
+    "joint_actions": ["co-contraction of antagonist muscle pairs", "isometric hold at target angle", "instantaneous deceleration to zero angular velocity"]
+  },
+  {
+    "name": "Segment Isolation Control",
+    "description": "Segment isolation control is the neuromuscular ability to activate one body segment while suppressing involuntary movement in adjacent segments. When isolating the chest laterally, the hips and shoulders must remain stationary. This requires inhibiting the natural kinetic chain \u2014 the body\u2019s tendency to transmit force through connected segments. Training involves practicing each segment in front of a mirror, using tactile feedback (placing a hand on the segment that should remain still) and gradually increasing the range of motion of the moving segment while monitoring for unwanted co-movement.",
+    "body_parts": ["head", "shoulders", "chest", "hips", "upper arm", "hands"],
+    "joint_actions": ["selective activation of target segment musculature", "inhibition of adjacent segment kinetic chain response", "stabilization of non-moving segments through tonic contraction"]
+  },
+  {
+    "name": "Controlled Deceleration",
+    "description": "Controlled deceleration is the ability to bring a moving body segment from full speed to a complete stop within a precise, short time window. Unlike a natural slow-down, robotic deceleration should appear instantaneous \u2014 the segment is moving at full speed and then is suddenly frozen. This requires eccentric muscle contraction (muscle lengthening under tension) to absorb the momentum, followed by immediate isometric contraction to hold the position. The faster the original movement and the shorter the deceleration window, the more force the muscles must generate, which is why Dimestop at high tempos is an advanced skill.",
+    "body_parts": ["upper arm", "forearm", "quadriceps", "head", "chest"],
+    "joint_actions": ["eccentric contraction to absorb momentum", "transition to isometric hold", "zero-velocity endpoint maintenance"]
+  },
+  {
+    "name": "Sequential Segment Activation",
+    "description": "Sequential segment activation is the controlled firing of body segments in a specific order with precise inter-segment timing delays. This is the biomechanical basis of waving. The dancer must initiate motion in the first segment, then after a controlled delay (typically 100-200ms for robotic style), initiate the next segment while returning the first to neutral. The delay between segments creates the illusion of energy transfer. Robotic waving uses discrete, snapped transitions between segments rather than the smooth sinusoidal motion of fluid waving styles.",
+    "body_parts": ["fingers", "wrist", "forearm", "elbow", "upper arm", "shoulders", "chest"],
+    "joint_actions": ["sequential joint flexion with inter-segment delay", "return to neutral after wave passage", "discrete position snapping at each segment"]
+  },
+  {
+    "name": "Muscle Contraction Pulse",
+    "description": "A muscle contraction pulse is a rapid, isolated voluntary contraction followed by immediate relaxation of a specific muscle group. This produces the visible 'pop' or 'hit' in the body. The contraction duration is typically 50-100 milliseconds. Clean pulses require the ability to fire a single muscle group without recruiting adjacent muscles (motor unit specificity). Training progresses from large muscle groups (pectorals for chest pop) to smaller ones (forearm muscles for arm hit). The relaxation phase is as important as the contraction \u2014 incomplete relaxation creates a 'stuck' appearance rather than a crisp pop.",
+    "body_parts": ["chest", "upper arm", "forearm", "neck", "quadriceps"],
+    "joint_actions": ["rapid concentric contraction of target muscle group", "immediate full relaxation", "suppression of adjacent muscle recruitment"]
+  },
+  {
+    "name": "Anticipatory Motor Timing",
+    "description": "Anticipatory motor timing is the internal process of initiating a movement before the target beat so that the visible result (a stop, pop, or position arrival) coincides exactly with the musical accent. Because neural transmission, muscle activation, and limb inertia introduce delays between the decision to move and the visible outcome, the dancer must learn to internally 'pre-fire' movement commands. The anticipation window varies by movement complexity: a simple chest pop may need 80ms of anticipation, while a full-body Dimestop from fast motion may need 200ms or more. This skill improves with practice as the dancer calibrates their internal timing model.",
+    "body_parts": ["head", "neck", "shoulders", "chest", "hips", "upper arm", "elbow", "forearm", "wrist", "fingers", "hands", "quadriceps", "knee", "ankle"],
+    "joint_actions": ["pre-initiated motor command before target beat", "internal timing calibration", "real-time tempo tracking and adjustment"]
+  }
+]

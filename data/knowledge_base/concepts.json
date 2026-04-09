@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Embodied Cognition Principle",
+    "domain": "embodied_cognition",
+    "description": "Embodied cognition holds that cognitive processes are fundamentally shaped by the body's interactions with the physical world. In motor learning, this means that understanding a movement is not purely an abstract mental operation \u2014 it is grounded in sensorimotor experience. A dancer does not just 'know' what a Dimestop is conceptually; their understanding is constituted by the felt experience of muscle tension, proprioceptive feedback during the freeze, and the kinesthetic memory of successful executions. Instructional design informed by embodied cognition should reference specific physical sensations, body positions, and movement qualities, not just abstract descriptions."
+  },
+  {
+    "name": "Proprioceptive Feedback",
+    "domain": "embodied_cognition",
+    "description": "Proprioception is the body's sense of its own position, movement, and force without relying on vision. Proprioceptive receptors in muscles (muscle spindles), tendons (Golgi tendon organs), and joints provide continuous information about limb position and velocity. In robotic dance, proprioception is critical for body isolation \u2014 the dancer must sense whether non-moving segments have drifted without looking at them. Proprioceptive acuity improves with training and is enhanced by practicing with eyes closed, performing in varied spatial orientations, and using tactile reference points."
+  },
+  {
+    "name": "Motor Schema Theory",
+    "domain": "motor_learning",
+    "description": "Schmidt's motor schema theory proposes that rather than storing a separate motor program for every movement variation, the motor system develops generalized schemas \u2014 abstract rules that relate initial conditions, movement parameters, sensory consequences, and outcomes. When a dancer learns Dimestop at multiple tempos and in multiple body configurations, they are not memorizing each specific execution. They are developing a Dimestop schema that can generate appropriate motor commands for novel conditions. Schema formation is promoted by variable practice \u2014 performing the same skill under diverse conditions rather than repeating identical executions."
+  },
+  {
+    "name": "Stages of Motor Learning (Fitts and Posner)",
+    "domain": "motor_learning",
+    "description": "Fitts and Posner's three-stage model describes motor learning as progressing through cognitive, associative, and autonomous stages. In the cognitive stage, the learner relies on explicit instructions and conscious attention \u2014 each joint lock requires deliberate thought. In the associative stage, the learner refines the movement through practice, reducing errors and variability. In the autonomous stage, the movement becomes automatic and can be executed while attending to other demands (such as musicality and creative variation). Instructional formats may have different effectiveness at different stages: rules may be most helpful in the cognitive stage, while imagery and analogy may become more effective as learners develop internal movement representations."
+  },
+  {
+    "name": "Cognitive Load in Motor Learning",
+    "domain": "cognitive_load",
+    "description": "Cognitive load theory distinguishes between intrinsic load (the inherent complexity of the material), extraneous load (unnecessary difficulty introduced by poor instructional design), and germane load (the mental effort devoted to building schemas). In motor skill instruction, intrinsic load increases with the number of body segments to coordinate simultaneously. Extraneous load can be increased by instructions that are ambiguous, overly verbose, or mismatched with the learner's current stage. Germane load is promoted by instruction that directs attention to the critical features of the movement. Different representational formats (images, rules, analogies) may distribute cognitive load differently across these three categories."
+  },
+  {
+    "name": "Repetitive Strain and Joint Stress in Dance",
+    "domain": "injury_prevention",
+    "description": "Robotic dance places unique stress on joints due to the sharp, sudden stops and the isometric holds required by Dimestop and isolation techniques. Repeated eccentric contractions during controlled deceleration can lead to muscle microtears if recovery is insufficient. Joint locking under momentum generates compressive forces that can stress cartilage and ligaments, particularly in the wrist, elbow, and knee. Risk is elevated when beginners attempt high-tempo Dimestops before developing adequate muscle strength to absorb the deceleration forces. Recommended mitigations include progressive tempo increases, adequate warm-up focusing on the most-stressed joints, and limiting high-intensity practice sessions to avoid cumulative fatigue."
+  },
+  {
+    "name": "Proprioception and Balance Development",
+    "domain": "physical_development",
+    "description": "Proprioceptive training improves the dancer's ability to sense and control body position without visual feedback. Exercises include single-leg balance holds (eyes open then eyes closed), slow-motion isolation sequences performed without a mirror, and partner exercises where one dancer corrects the other's position through touch rather than visual demonstration. Balance development is essential for maintaining stability during single-segment isolation \u2014 moving the chest laterally shifts the center of gravity, and the legs must compensate automatically. Progressive proprioceptive training reduces reliance on mirror feedback and develops the internal body awareness needed for performance contexts where mirrors are unavailable."
+  },
+  {
+    "name": "Coordination and Kinetic Chain Development",
+    "domain": "physical_development",
+    "description": "Coordination development for robotic dance involves two opposing skills: activating the kinetic chain (for waving, where energy transfers sequentially through segments) and inhibiting it (for isolation, where one segment moves while the chain is suppressed). Training alternates between chain-activation exercises (sequential waves at increasing speeds) and chain-inhibition exercises (isolations under increasing range of motion). Over time, the dancer develops fine-grained voluntary control over inter-segment coupling, which is the physical foundation for all robotic dance skills."
+  }
+]
